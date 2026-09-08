@@ -1,7 +1,10 @@
 # Arr Watch
 
-A Jellyfin 10.11 plugin that connects Radarr and Sonarr without exposing either
+A Jellyfin 12 plugin that connects Radarr and Sonarr without exposing either
 service to web clients.
+
+> Version 0.4.0.0 and later require Jellyfin 12.0 and File Transformation 3.0.
+> Jellyfin 10.11 installations must use the retained 0.3.x releases.
 
 Radarr supplies monitored movie status to Jellyfin Enhanced and confirmed
 future digital movie releases to JellySpotlight. Sonarr supplies confirmed
@@ -24,7 +27,7 @@ into one chronological `Coming soon` feed.
 | Component | Status | Used for |
 | --- | --- | --- |
 | Jellyfin Server 12.0 | Required | Supported server and plugin ABI |
-| [File Transformation](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation) | Required | Injects Arr Watch into Jellyfin Web |
+| [File Transformation 3.0](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation) | Required | Injects Arr Watch into Jellyfin Web |
 | Radarr with the v3 API | Optional service | Movie status, digital release dates and artwork |
 | Sonarr with the v3 API | Optional service | Season premiere dates and series artwork |
 | [Jellyfin Enhanced](https://github.com/n00bcodr/Jellyfin-Enhanced) with Seerr search enabled | Optional integration | Marks monitored movie request actions |
