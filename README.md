@@ -23,7 +23,7 @@ into one chronological `Coming soon` feed.
 
 | Component | Status | Used for |
 | --- | --- | --- |
-| Jellyfin Server 10.11.11 | Required | Supported server and plugin ABI |
+| Jellyfin Server 12.0 | Required | Supported server and plugin ABI |
 | [File Transformation](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation) | Required | Injects Arr Watch into Jellyfin Web |
 | Radarr with the v3 API | Optional service | Movie status, digital release dates and artwork |
 | Sonarr with the v3 API | Optional service | Season premiere dates and series artwork |
@@ -66,4 +66,4 @@ TMDB image host.
 dotnet build ArrWatch.sln --configuration Release
 ```
 
-The project targets .NET 9 and builds against Jellyfin 10.11.11.
+The project targets .NET 10 and builds against Jellyfin 12.0.
