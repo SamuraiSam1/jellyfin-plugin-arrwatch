@@ -36,7 +36,6 @@ public sealed class SonarrService
         var now = DateTimeOffset.UtcNow;
         return episodes
             .Where(episode => episode.SeasonNumber > 0
-                && episode.EpisodeNumber == 1
                 && episode.Monitored
                 && !episode.HasFile
                 && episode.AirDateUtc is not null
