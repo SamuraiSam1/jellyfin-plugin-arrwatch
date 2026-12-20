@@ -12,7 +12,7 @@
         "changelog": "Include mid-season episodes (Episode 2+).",
         "targetAbi": "12.0.0.0",
         "sourceUrl": "https://github.com/SamuraiSam1/jellyfin-plugin-arrwatch/releases/download/v99.0.0/arrwatch-dll.zip",
-        "checksum": "667c28674a4292b1a17268fdf55b5ee0",
+        "checksum": "d7f13b45aa17f2fa398d30383bd3b748",
         "timestamp": "2026-11-15T21:42:00Z"
       }
     ]
