@@ -4,7 +4,7 @@
     "name": "ArrWatch",
     "description": "Custom ArrWatch build with mid-season episode support.",
     "overview": "Track upcoming movies and TV episodes from Radarr and Sonarr.",
-    "owner": "YOUR-GITHUB-USERNAME",
+    "owner": "SamuraiSam1",
     "category": "General",
     "versions": [
       {
